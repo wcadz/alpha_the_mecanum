@@ -1,0 +1,11 @@
+# Visual Studio
+.vs/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+
+# Build files
+build/
+out/
+CMakeFiles/
+CMakeCache.txt
